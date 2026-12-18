@@ -256,13 +256,13 @@ I'm open to customer delivery / IT coordination roles, backend engineering, LMS/
 
 ## Production deployment
 
-From the repository root, install from the lockfile and run the build-and-start command:
+From the repository root on the Linux host, set `PORT` in `.env` to the portfolio port configured in your reverse proxy, then install from the lockfile and run the build-and-start command:
 
 ```sh
 npm ci
 npm run build:start
 ```
 
-The command starts the production server only if the build succeeds. Keep it running under the host's process manager. If your reverse proxy needs a fixed port, set `PORT` in the service environment (for example, `PORT=3001 npm run build:start`). Use `npm run dev` only for development. If using the contact form, set the `NEXT_PUBLIC_EMAILJS_*` variables before building.
+The command starts the production server only if the build succeeds. Keep it running under the host's process manager. Production `start` preloads the repo-root `.env` before Next.js runs and ignores any inherited `PORT` from the process manager. Use `npm run dev` only for development. If using the contact form, set the `NEXT_PUBLIC_EMAILJS_*` variables before building.
 
 After deployment, verify the `marwanelmallah.com` property in [Google Search Console](https://search.google.com/search-console/), submit `https://marwanelmallah.com/sitemap.xml` in Sitemaps, then use URL Inspection on `https://marwanelmallah.com/` to check the canonical and request indexing. The portfolio homepage is the indexable page; the downloadable CV remains publicly available but is marked `noindex` separately. `/llms.txt` is an optional plain-text guide, not a requirement for Google Search or a guarantee of citations.
