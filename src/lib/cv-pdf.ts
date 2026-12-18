@@ -5,7 +5,7 @@ import { DATA } from "@/data/portfolio-data";
 
 type Exp = { role: string; company: string; location: string; period: string; bullets: string[] };
 type Skill = { category: string; items: string[] };
-type Proj = { title: string; description: string; tags: string[] };
+type Proj = { title: string; description: string; tags: string[]; website?: string };
 type Ach = { metric: string; detail: string };
 
 const INK = "0.10 0.10 0.10";
@@ -64,7 +64,9 @@ export function buildCvPdf(): Buffer {
   const gap = (n: number) => { y -= n; };
 
   const para = (s: string, size: number, bold: boolean, color: string, lh: number, indent = 0) => {
-    for (const line of wrap(bold ? "HB" : "H", size, s, W - indent)) {
+    const lines = wrap(bold ? "HB" : "H", size, s, W - indent);
+    need(lines.length * lh);
+    for (const line of lines) {
       need(lh);
       page().text(M + indent, y - size, size, bold ? "F2" : "F1", color, line);
       y -= lh;
@@ -103,7 +105,15 @@ export function buildCvPdf(): Buffer {
     para(job.role, 10, true, INK, 13);
     para(`${job.company} - ${job.location} | ${job.period}`, 9, false, MUTED, 12);
     gap(3);
-    for (const b of job.bullets.slice(0, 4)) para(`-  ${b}`, 9.2, false, INK, 13, 6);
+    for (const b of job.bullets.slice(0, 4)) {
+      const bullet = `-  ${b}`;
+      const bulletHeight = 13 * wrap("H", 9.2, bullet, W - 6).length;
+      if (y - bulletHeight < 50) {
+        need(bulletHeight);
+        para(`${job.role}, ${job.company} (continued)`, 9.2, true, INK, 13);
+      }
+      para(bullet, 9.2, false, INK, 13, 6);
+    }
     gap(6);
   }
 
@@ -116,10 +126,13 @@ export function buildCvPdf(): Buffer {
 
   head("Selected Projects");
   for (const p of (DATA.projects as Proj[]).slice(0, 6)) {
-    need(52);
+    const descriptionHeight = wrap("H", 9, p.description, W).length * 12.5;
+    const tagHeight = wrap("H", 8.3, p.tags.join("  |  "), W).length * 11.5;
+    need(13 + descriptionHeight + tagHeight + (p.website ? 11.5 : 0));
     para(p.title, 9.5, true, INK, 13);
     para(p.description, 9, false, INK, 12.5);
-    para(p.tags.join("  |  "), 8.3, false, FAINT, 11.5);
+    para(p.tags.join("  |  "), 8.3, false, MUTED, 11.5);
+    if (p.website) para(p.website, 8.3, false, MUTED, 11.5);
     gap(6);
   }
 

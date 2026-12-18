@@ -1,18 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Playfair_Display, Source_Sans_3 } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+const bodyFont = Source_Sans_3({ variable: "--font-portfolio-body", subsets: ["latin"], display: "swap" });
+const displayFont = Playfair_Display({ variable: "--font-portfolio-display", subsets: ["latin"], display: "swap" });
 
 const SITE_URL = "https://marwanelmallah.com";
 const SITE_NAME = "Marwan Elmallah";
@@ -153,7 +146,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${bodyFont.variable} ${displayFont.variable} antialiased`}
       >
         {children}
         <Analytics />

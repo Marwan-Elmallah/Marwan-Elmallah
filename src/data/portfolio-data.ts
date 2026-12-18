@@ -109,7 +109,7 @@ export const DATA = {
         "Engineered Finance Management SaaS: double-entry accounting engine, idempotent payment APIs with full reconciliation, and complete employee lifecycle (salary, payslips, overtime, deductions).",
         "Delivered MVP with 15+ RESTful APIs in 2 weeks covering patient scheduling, billing, asset management, and multi-role workflows.",
         "Owned end-to-end deployment: AWS EC2, Docker containers, Cloudflare WAF (OWASP Top 10), zero-downtime DNS migration with custom tenant domains.",
-        "Actively developing NestJS-based backend ('benaa') deployed on AWS EC2 via Docker with repeatable CI-friendly deploy workflow.",
+        "Developed a NestJS-based backend ('benaa') deployed on AWS EC2 via Docker with repeatable CI-friendly deploy workflow.",
       ],
     },
     {
@@ -155,7 +155,8 @@ export const DATA = {
       description: "Production REST API for full patient lifecycle: registration, scheduling, medical history, billing, and real-time SSE notifications. Three-tier RBAC with JWT enforcement and centralized audit logging.",
       tags: ["NestJS", "TypeScript", "MySQL", "Sequelize", "SSE", "RBAC", "Docker", "Cloudflare"],
       github: null,
-      demo: "https://gomedical.evosmart.co",
+      demo: null,
+      linkNote: "Demo unavailable",
       highlight: "Sole backend engineer · Production",
     },
     {
@@ -164,7 +165,8 @@ export const DATA = {
       description: "Multi-tenant accounting engine with double-entry ledger, idempotent payment APIs, payroll processing, payslip generation, and fixed asset lifecycle management.",
       tags: ["Node.js", "Express", "MySQL", "JWT", "Docker", "Multi-tenant"],
       github: null,
-      demo: "https://finance.evosmart.co",
+      demo: null,
+      linkNote: "Demo unavailable",
       highlight: "15+ APIs in 2 weeks · MVP",
     },
     {
