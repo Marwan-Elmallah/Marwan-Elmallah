@@ -1,14 +1,7 @@
 import type { MetadataRoute } from "next";
-
-const SITE_URL = "https://marwanelmallah.com";
+import { HOME_URL } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
-    {
-      url: SITE_URL,
-      lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 1,
-    },
-  ];
+  // This is a single-page portfolio. Do not list anchor fragments or the PDF download.
+  return [{ url: HOME_URL }];
 }
