@@ -1,10 +1,10 @@
 export const DATA = {
   name: "Marwan Elmallah",
-  title: "Senior Technical Support Engineer & Backend Engineer",
-  tagline: "I build production-ready SaaS backends and keep enterprise systems running — from fiber-optic deployments to multi-tenant REST APIs.",
+  title: "Customer Delivery & IT Coordination Specialist",
+  tagline: "I coordinate software rollouts and IT support for energy-sector customers at IPS Energy. I also build SaaS backends.",
   about: [
-    "Electronics & Communications Engineering graduate with 4+ years spanning two disciplines: enterprise IT infrastructure and backend SaaS development. I keep mission-critical systems reliable for 100+ users at Bayanat Smart Systems while architecting secure, multi-tenant platforms for healthcare and fintech at EVO Smart Control.",
-    "My edge is system-level thinking. Understanding infrastructure from the silicon up — fiber-optic ONT deployments, IoT device integration, DNS migrations, Cloudflare WAF — makes me a sharper backend engineer and a faster incident responder than most."
+    "Since September 2026, I've worked at IPS Energy as a Customer Delivery & IT Coordination Specialist. I work with customer IT and internal delivery teams to support software rollouts, coordinate access, and troubleshoot issues. Before IPS Energy, I supported enterprise systems at Bayanat Smart Systems and built healthcare and finance backends at EVO Smart Control.",
+    "I studied Electronics & Communications Engineering. Working across networking, infrastructure, and backend development helps me trace problems across systems, from network access to the application and database."
   ],
   email: "me@marwanelmallah.com",
   phone: "+971 588120178",
@@ -139,6 +139,16 @@ export const DATA = {
   ],
 
   projects: [
+    {
+      title: "Kasbio",
+      emoji: "🛒",
+      description: "Cloud-based ERP and point-of-sale software for managing sales, inventory, purchases, expenses, and reporting in Arabic and English.",
+      tags: ["ERP", "Point of sale", "Inventory"],
+      github: null,
+      demo: null,
+      website: "https://kasbio.com/",
+      highlight: "Founder & developer",
+    },
     {
       title: "EvoSmart Medical SaaS",
       emoji: "💊",

@@ -173,6 +173,7 @@ export default function Portfolio() {
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         html { scroll-behavior: smooth; }
         .card-hover:hover { border-color: ${t.borderHover} !important; transform: translateY(-3px); box-shadow: ${t.shadow}; }
+        .projects-grid > * { min-width: 0; }
         .nav-link:hover { color: ${t.goldLight} !important; }
         .tag { display: inline-block; font-size: 0.65rem; letter-spacing: 0.09em; text-transform: uppercase; padding: 3px 9px; border-radius: 1px; font-family: 'Source Sans 3', sans-serif; font-weight: 600; }
         .btn-gold { background: linear-gradient(135deg, ${t.gold}, ${t.goldLight}); color: #080F1D; border: none; padding: 11px 28px; font-family: 'Source Sans 3', sans-serif; font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 700; cursor: pointer; border-radius: 1px; transition: opacity 0.2s, transform 0.2s; }
@@ -255,7 +256,7 @@ export default function Portfolio() {
             </FadeIn>
             <FadeIn delay={0.16}>
               <p style={{ fontSize: "clamp(0.82rem, 1.5vw, 1rem)", color: t.gold, fontFamily: "'Source Sans 3', sans-serif", letterSpacing: "0.22em", textTransform: "uppercase", marginBottom: "0.6rem", fontWeight: 400 }}>
-                Senior Technical Support Engineer · Backend Developer
+                {DATA.title} · Backend Engineer
               </p>
               <p style={{ fontSize: "clamp(0.72rem, 1.2vw, 0.82rem)", color: t.textSubtle, fontFamily: "'Source Sans 3', sans-serif", letterSpacing: "0.18em", textTransform: "uppercase", marginBottom: "1.8rem" }}>
                 Healthcare SaaS · Fintech · Moodle LMS · IoT · Networking
@@ -444,7 +445,7 @@ export default function Portfolio() {
               {DATA.projects.map((proj, i) => (
                 <FadeIn key={proj.title} delay={i * 0.07}>
                   <div className="card-hover" style={{ ...s.card, display: "flex", flexDirection: "column", height: "100%" }}>
-                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: "0.6rem" }}>
+                    <div style={{ display: "flex", flexWrap: "wrap", gap: "0.4rem", justifyContent: "space-between", alignItems: "flex-start", marginBottom: "0.6rem" }}>
                       <h3 style={{ fontFamily: "'Playfair Display', serif", fontSize: "1.1rem", fontWeight: 700, color: t.text }}>
                         <span style={{ marginRight: "0.4rem" }}>{proj.emoji}</span>{proj.title}
                       </h3>
@@ -458,10 +459,11 @@ export default function Portfolio() {
                         <span key={tag} className="tag" style={{ background: `${t.gold}0C`, color: t.textMuted, border: `1px solid ${t.border}` }}>{tag}</span>
                       ))}
                     </div>
-                    <div style={{ display: "flex", gap: "0.65rem", marginTop: "auto" }}>
+                    <div style={{ display: "flex", flexWrap: "wrap", gap: "0.65rem", marginTop: "auto" }}>
                       {proj.github && <a href={proj.github} target="_blank" rel="noreferrer" className="btn-outline"><IconGithub /> Code</a>}
                       {proj.demo && <a href={proj.demo} target="_blank" rel="noreferrer" className="btn-outline"><IconExternal /> Demo</a>}
-                      {!proj.github && !proj.demo && <span style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: "0.72rem", color: t.textSubtle, letterSpacing: "0.1em", fontStyle: "italic" }}>Private · Internal</span>}
+                      {proj.website && <a href={proj.website} target="_blank" rel="noreferrer" className="btn-outline"><IconExternal /> Visit {proj.title}</a>}
+                      {!proj.github && !proj.demo && !proj.website && <span style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: "0.72rem", color: t.textSubtle, letterSpacing: "0.1em", fontStyle: "italic" }}>Private · Internal</span>}
                     </div>
                   </div>
                 </FadeIn>
