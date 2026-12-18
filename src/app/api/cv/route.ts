@@ -10,6 +10,7 @@ export async function GET() {
         "Content-Type": "application/pdf",
         "Content-Disposition": 'attachment; filename="Marwan_Elmallah_CV.pdf"',
         "Cache-Control": "no-store",
+      "X-Robots-Tag": "noindex",
       },
     });
   } catch (e) {
