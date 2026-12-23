@@ -125,7 +125,7 @@ export default function Portfolio() {
   const t = isDark ? THEMES.dark : THEMES.light;
 
   useEffect(() => {
-    const sections = ["hero", "about", "skills", "experience", "projects", "contact"];
+    const sections = ["hero", "about", "services", "skills", "experience", "projects", "education", "contact"];
     const obs = new IntersectionObserver((entries) => {
       entries.forEach((e) => { if (e.isIntersecting) setActiveSection(e.target.id); });
     }, { threshold: 0.25 });
@@ -157,6 +157,7 @@ export default function Portfolio() {
 
   const navItems = [
     { id: "about", label: "About" },
+    { id: "services", label: "Services" },
     { id: "skills", label: "Skills" },
     { id: "experience", label: "Experience" },
     { id: "projects", label: "Projects" },
@@ -271,7 +272,7 @@ export default function Portfolio() {
             </div>
             <div>
               <div style={{ display: "flex", gap: "1.5rem", marginTop: "3rem", flexWrap: "wrap" }}>
-                {[{ label: "LinkedIn", href: DATA.linkedin }, { label: "GitHub", href: DATA.github }, { label: "Portfolio", href: DATA.portfolio }, { label: "Email", href: `mailto:${DATA.email}` }].map((l) => (
+                {[{ label: "LinkedIn", href: DATA.linkedin }, { label: "GitHub", href: DATA.github }, { label: "Kasbio", href: "https://kasbio.com/" }, { label: "Email", href: `mailto:${DATA.email}` }].map((l) => (
                   <a key={l.label} href={l.href} target="_blank" rel="noreferrer"
                     style={{ fontFamily: "var(--font-portfolio-body), system-ui, sans-serif", fontSize: "0.68rem", letterSpacing: "0.2em", textTransform: "uppercase", color: t.textSubtle, textDecoration: "none", transition: "color 0.2s", fontWeight: 600 }}
                     onMouseEnter={(e) => (e.target.style.color = t.gold)}
@@ -335,6 +336,28 @@ export default function Portfolio() {
                   </div>
                 ))}
               </div>
+            </div>
+          </div>
+        </section>
+
+
+        {/* ── SERVICES ── */}
+        <section id="services">
+          <div style={s.section}>
+            <div>
+              <p style={s.eyebrow}>What I Do</p>
+              <h2 style={s.h2}>Services</h2>
+              <div style={s.rule} />
+            </div>
+            <div className="skills-grid" style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "1.25rem" }}>
+              {DATA.services.map((service) => (
+                <div key={service.title}>
+                  <div className="card-hover" style={{ ...s.card, height: "100%" }}>
+                    <h3 style={{ fontFamily: "var(--font-portfolio-display), Georgia, serif", fontSize: "1.05rem", color: t.text, marginBottom: "0.7rem", fontWeight: 700 }}>{service.title}</h3>
+                    <p style={{ color: t.textMuted, fontFamily: "var(--font-portfolio-body), system-ui, sans-serif", fontSize: "0.9rem", lineHeight: 1.75 }}>{service.description}</p>
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
         </section>
@@ -462,6 +485,29 @@ export default function Portfolio() {
           </div>
         </section>
 
+
+        {/* ── EDUCATION ── */}
+        <section id="education">
+          <div style={s.section}>
+            <div>
+              <p style={s.eyebrow}>Credentials</p>
+              <h2 style={s.h2}>Education &amp; Certifications</h2>
+              <div style={s.rule} />
+            </div>
+            <div className="skills-grid" style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "1.25rem" }}>
+              {DATA.education.map((item) => (
+                <div key={item.credential}>
+                  <div className="card-hover" style={{ ...s.card, height: "100%" }}>
+                    <span className="tag" style={{ background: `${t.gold}13`, color: t.gold, border: `1px solid ${t.gold}28` }}>{item.year}</span>
+                    <h3 style={{ fontFamily: "var(--font-portfolio-display), Georgia, serif", fontSize: "1.02rem", color: t.text, margin: "0.8rem 0 0.4rem", fontWeight: 700 }}>{item.credential}</h3>
+                    <p style={{ color: t.textMuted, fontFamily: "var(--font-portfolio-body), system-ui, sans-serif", fontSize: "0.88rem", lineHeight: 1.7 }}>{item.issuer}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* ── CONTACT ── */}
         <section id="contact" style={{ background: t.bgAlt, borderTop: `1px solid ${t.border}` }}>
           <div style={s.section}>
@@ -478,7 +524,7 @@ export default function Portfolio() {
                 <div style={{ display: "flex", flexDirection: "column", gap: "1.1rem", marginBottom: "2rem" }}>
                   {[
                     { label: "Email", value: DATA.email, href: `mailto:${DATA.email}` },
-                    { label: "Phone", value: DATA.phone, href: `tel:${DATA.phone}` },
+                    { label: "Phone", value: DATA.phone, href: `tel:${DATA.phone.replace(/\s/g, "")}` },
                     { label: "Location", value: DATA.location, href: null },
                   ].map((c) => (
                     <div key={c.label}>
