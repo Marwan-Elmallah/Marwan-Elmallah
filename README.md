@@ -27,9 +27,10 @@
 
 ## 👋 About Me
 
-Engineer with **4+ years** bridging enterprise delivery, IT infrastructure, and backend software development across Egypt and the UAE. I lead customer onboarding and multi-stakeholder coordination for BIM/VDC SaaS at **IPS Energy ME**, deliver 98% SLA enterprise support, and architect production-ready multi-tenant backends for **healthcare and fintech**.
+Engineer with **6+ years** bridging enterprise delivery, IT infrastructure, and backend software development across Egypt and the UAE. I lead customer onboarding and multi-stakeholder coordination for BIM/VDC SaaS at **IPS Energy ME**, deliver 98% SLA enterprise support, and architect production-ready multi-tenant backends for **healthcare and fintech**.
 
 - 💼 **Customer Delivery & IT Coordination Specialist @ IPS Energy ME FZCO** (Dubai, UAE) — Sep 2026 – Present · BIM/VDC SaaS (BIM OS)
+- 🛒 **Founder & Developer @ [Kasbio](https://kasbio.com)** — Arabic-first ERP & point-of-sale SaaS for small shops: sales, inventory, purchases, expenses, online ordering, multi-branch operations, employee permissions & daily net-profit reporting (Arabic/English)
 - 🔭 **Senior Technical Support Engineer @ Bayanat Smart Systems** (Ras Al Khaimah, UAE) — May – Sep 2026 (promoted)
 - 🛠️ **Backend Engineer @ EVO Smart Control** (UAE) — sole backend engineer across Medical and Finance SaaS platforms
 - 🎓 **Moodle Developer** — administration, custom PHP plugin development, theming, REST API & SSO integration
@@ -50,10 +51,18 @@ Engineer with **4+ years** bridging enterprise delivery, IT infrastructure, and 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 ![SSE](https://img.shields.io/badge/SSE-FF6C37?style=flat-square&logo=eventstore&logoColor=white)
 
+### Product & Frontend
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Arabic/English i18n](https://img.shields.io/badge/Arabic%2FEnglish_i18n-C9A84C?style=flat-square&logoColor=black)
+![ERP/POS](https://img.shields.io/badge/ERP_%26_POS-2E6DA4?style=flat-square&logoColor=white)
+
 ### Databases & Caching
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
@@ -81,6 +90,8 @@ Engineer with **4+ years** bridging enterprise delivery, IT infrastructure, and 
 ![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=flat-square&logo=cpanel&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![PM2](https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux VPS](https://img.shields.io/badge/Linux_VPS-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ### IT Operations & IoT
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
@@ -101,6 +112,18 @@ Engineer with **4+ years** bridging enterprise delivery, IT infrastructure, and 
 ---
 
 ## 🏗️ Featured Projects
+
+### 🛒 Kasbio — Arabic-First ERP & Point of Sale
+> Founder & developer · Cloud business software for small Arabic-speaking shops
+
+- 🧾 **Sales & POS** with inventory, purchases, expenses, returns/exchange, and daily net-profit reporting
+- 🌐 **Online store & table QR ordering**, multi-branch operations, and granular employee-role permissions
+- 🌍 **Arabic (RTL) and English** across the workspace, admin, storefront, and transactional email
+- 🏗️ Next.js / TypeScript frontend, Node.js backend, PostgreSQL, Cloudflare, Linux VPS in France
+
+[![Visit Kasbio](https://img.shields.io/badge/Visit_Kasbio-16A34A?style=flat-square&logoColor=white)](https://kasbio.com)
+
+---
 
 ### 🏥 EvoSmart Medical Center Management SaaS
 > Full patient lifecycle REST API — scheduling, billing, medical history & real-time notifications
@@ -155,7 +178,7 @@ Engineer with **4+ years** bridging enterprise delivery, IT infrastructure, and 
 
 ---
 
-### 💬 Real-Time Chat Group App
+### 💬 Real-Time Chat Group App (Earlier Project)
 > Bidirectional chat application with group room management, online presence, and typing indicators
 
 - ⚡ Socket.io-powered real-time messaging with room management
@@ -178,7 +201,7 @@ Engineer with **4+ years** bridging enterprise delivery, IT infrastructure, and 
 
 ---
 
-### 🧩 Portfolio Builder Backend
+### 🧩 Portfolio Builder Backend (Earlier Project)
 > REST API powering a full-stack developer portfolio platform
 
 - 🔐 JWT authentication with Joi schema validation

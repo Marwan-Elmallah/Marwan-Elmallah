@@ -1,14 +1,15 @@
 export const DATA = {
   name: "Marwan Elmallah",
   title: "Customer Delivery & IT Coordination Specialist",
-  tagline: "I coordinate software rollouts and IT support for energy-sector customers at IPS Energy. I also build SaaS backends.",
+  tagline: "I coordinate software rollouts and IT support for energy-sector customers at IPS Energy, build SaaS backends, and founded Kasbio, Arabic-first business software for small shops.",
   about: [
     "Since September 2026, I've worked at IPS Energy as a Customer Delivery & IT Coordination Specialist. I work with customer IT and internal delivery teams to support software rollouts, coordinate access, and troubleshoot issues. Before IPS Energy, I supported enterprise systems at Bayanat Smart Systems and built healthcare and finance backends at EVO Smart Control.",
+    "I also founded and build Kasbio, Arabic-first ERP and point-of-sale software for small shops, covering sales, inventory, purchases, expenses, online ordering, multi-branch operations, and daily profit reporting in Arabic and English.",
     "I studied Electronics & Communications Engineering. Working across networking, infrastructure, and backend development helps me trace problems across systems, from network access to the application and database."
   ],
   email: "me@marwanelmallah.com",
   phone: "+971 588120178",
-  location: "United Arab Emirates",
+  location: "Dubai, United Arab Emirates",
   linkedin: "https://www.linkedin.com/in/marwan-elmallah",
   github: "https://github.com/marwan-elmallah",
   portfolio: "https://marwanelmallah.com",
@@ -16,7 +17,7 @@ export const DATA = {
   cvUrl: "/api/cv",
 
   stats: [
-    { value: "4+", label: "Years Experience" },
+    { value: "6+", label: "Years Experience" },
     { value: "100+", label: "Enterprise Users" },
     { value: "98%", label: "SLA Compliance" },
     { value: "30%", label: "Downtime Reduced" },
@@ -26,17 +27,22 @@ export const DATA = {
     {
       category: "Backend Development",
       icon: "⚙️",
-      items: ["Node.js", "NestJS", "Express.js", "TypeScript", "REST APIs", "JWT Auth", "SSE", "Socket.io", "BullMQ", "Sequelize ORM"],
+      items: ["Node.js", "NestJS", "Express.js", "TypeScript", "REST APIs", "JWT Auth", "RBAC", "SSE", "Socket.io", "BullMQ"],
     },
     {
       category: "Databases & Caching",
       icon: "🗄️",
-      items: ["MySQL", "MongoDB", "Redis", "Supabase", "Multi-tenant Schema Design", "N+1 Query Optimization"],
+      items: ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Supabase", "Sequelize ORM", "Multi-tenant Schema Design", "Query Optimization"],
+    },
+    {
+      category: "Product & Frontend",
+      icon: "🧭",
+      items: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Arabic / English i18n", "RTL Interfaces", "ERP & POS", "SaaS Product Delivery"],
     },
     {
       category: "Cloud & DevOps",
       icon: "☁️",
-      items: ["AWS EC2 · S3 · IAM", "Docker", "PM2", "Cloudflare WAF/SSL", "DigitalOcean", "Render", "cPanel", "n8n Automation"],
+      items: ["AWS EC2 · S3 · IAM", "Docker", "GitHub Actions", "PM2", "Cloudflare WAF/SSL", "Linux VPS", "aaPanel", "DigitalOcean", "n8n Automation"],
     },
     {
       category: "LMS & Moodle",
@@ -44,14 +50,42 @@ export const DATA = {
       items: ["Moodle Admin", "PHP Plugin Development", "Custom Theming", "REST API Integration", "SSO / OAuth", "Laragon · Herd"],
     },
     {
-      category: "IT Operations & IoT",
+      category: "IT, Networking & IoT",
       icon: "🖥️",
-      items: ["Windows/Linux Admin", "Active Directory", "SCCM · JAMF · IVANTI", "Teltonika GPS", "ZKTeco Biometrics", "Excel/VBA Automation"],
+      items: ["Windows/Linux Admin", "Active Directory", "SCCM · JAMF · IVANTI", "CCNA-Level Networking", "Fiber Optic · ONT Config", "Teltonika GPS", "ZKTeco Biometrics", "Excel/VBA Automation", "Audit Logging"],
+    },
+  ],
+
+  services: [
+    {
+      title: "Customer Delivery & IT Coordination",
+      description: "Software rollout coordination between customer IT and internal delivery teams, including access, connectivity, dependencies, readiness, and first-line issue resolution.",
     },
     {
-      category: "Networking & Security",
-      icon: "🌐",
-      items: ["CCNA-Level Networking", "Fiber Optic · ONT Config", "Router/Switch Setup", "RBAC", "Audit Logging", "WAF Rules"],
+      title: "Backend & SaaS Engineering",
+      description: "Multi-tenant Node.js and NestJS backends with REST APIs, role-based access, audit trails, real-time updates, and production deployment.",
+    },
+    {
+      title: "IT, LMS & IoT Integration",
+      description: "Enterprise support and integrations across Windows/Linux, Active Directory, Moodle, GPS tracking, biometrics, networking, and automation.",
+    },
+  ],
+
+  education: [
+    {
+      credential: "B.Sc. Electronics & Communications Engineering",
+      issuer: "Alexandria Institute of Engineering & Technology (AIET)",
+      year: "2020",
+    },
+    {
+      credential: "Vehicle Tracking System Accreditation",
+      issuer: "UAE General Regulatory Authority (GRA)",
+      year: "Active",
+    },
+    {
+      credential: "CCNA-Level Networking",
+      issuer: "Cisco curriculum",
+      year: "—",
     },
   ],
 
@@ -142,8 +176,8 @@ export const DATA = {
     {
       title: "Kasbio",
       emoji: "🛒",
-      description: "Cloud-based ERP and point-of-sale software for managing sales, inventory, purchases, expenses, and reporting in Arabic and English.",
-      tags: ["ERP", "Point of sale", "Inventory"],
+      description: "Arabic-first cloud ERP and point-of-sale software I founded and build for small shops: sales, inventory, purchases, expenses, online ordering, table QR ordering, multi-branch operations, employee permissions, and daily net-profit reporting in Arabic and English.",
+      tags: ["Next.js", "TypeScript", "Node.js", "PostgreSQL", "ERP", "Point of sale", "Multi-branch", "Arabic / English"],
       github: null,
       demo: null,
       website: "https://kasbio.com/",
@@ -204,15 +238,6 @@ export const DATA = {
       github: "https://github.com/Marwan-Elmallah/Opportunity-Back",
       demo: null,
       highlight: "40% less manual reporting",
-    },
-    {
-      title: "Portfolio Builder",
-      emoji: "🧩",
-      description: "Backend for a full-stack developer portfolio platform with JWT auth, Joi validation, Supabase storage, and clean CRUD REST architecture.",
-      tags: ["Node.js", "Express", "Supabase", "JWT", "Joi"],
-      github: "https://github.com/Marwan-Elmallah/Portfolio_Builder",
-      demo: "https://marwan-elmallah.github.io/Own_Portfolio",
-      highlight: null,
     },
     {
       title: "Chat Group App",
